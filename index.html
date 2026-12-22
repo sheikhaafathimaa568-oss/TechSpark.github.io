@@ -2,14 +2,14 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TechSpark 2027 | College Tech Fest</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuickFix Mobiles</title>
 <style>
 /* EDIT ZONE 1: COLOURS AND FONTS */
 :root {
-  --main-color: #4C1D95;
-  --background-color: #F5F3FF;
-  --accent-color: #BE185D;
+  --main-color: #1E3A8A;
+  --background-color: #F1F5F9;
+  --accent-color: #C2410C;
   --text-color: #1F2937;
   --heading-font: "Trebuchet MS", sans-serif;
   --body-font: Verdana, sans-serif;
@@ -21,87 +21,174 @@
   --hover-time: 0.3s;
   --hover-lift: -8px;
 }
-* { box-sizing: border-box; }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--background-color); color: var(--text-color); font-family: var(--body-font); line-height: 1.65; }
-h1,h2,h3 { font-family: var(--heading-font); color: var(--main-color); line-height: 1.15; }
-a { color: inherit; }
-header { background: var(--main-color); color: white; position: sticky; top: 0; z-index: 5; box-shadow: 0 3px 12px #1f293733; }
-.nav { max-width: 1100px; margin: auto; padding: 14px 22px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-.brand { color: white; text-decoration: none; font: bold 1.2rem var(--heading-font); }
-nav { display:flex; flex-wrap:wrap; gap: 18px; }
-nav a { color: white; text-decoration:none; font-size:.9rem; }
-nav a:hover { text-decoration:underline; }
-.hero { background: linear-gradient(135deg,var(--main-color),#6D28D9); color:white; text-align:center; padding: 90px 20px 76px; }
-.hero h1 { color:white; font-size:clamp(2.4rem,6vw,4.6rem); margin: 10px auto 16px; }
-.hero p { font-size:1.05rem; }
-.pill { display:inline-block; border:1px solid #ffffff88; border-radius:999px; padding:6px 14px; }
-.button { display:inline-block; margin-top:18px; padding:12px 22px; border-radius:var(--corner); background:var(--accent-color); color:white; text-decoration:none; font-weight:bold; transition: transform var(--hover-time), filter var(--hover-time); }
-.button:hover { transform:translateY(-3px); filter:brightness(1.1); }
-.countdown { margin:24px auto 0; display:flex; justify-content:center; gap:12px; flex-wrap:wrap; }
-.count { min-width:90px; padding:12px; border:1px solid #ffffff66; border-radius:var(--corner); background:#ffffff14; }
-.count strong { display:block; font: bold 1.7rem var(--heading-font); }
-section { max-width:1100px; margin:auto; padding:70px 22px; opacity:0; transform:translateY(var(--fade-distance)); transition: opacity var(--fade-time) ease, transform var(--fade-time) ease; }
-section.visible { opacity:1; transform:translateY(0); }
-.section-title { text-align:center; font-size:2.2rem; margin:0 0 14px; }
-.intro { max-width:700px; text-align:center; margin:0 auto 30px; }
-.cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:18px; }
-.card { background:white; border-radius:var(--corner); padding:24px; box-shadow:0 5px 18px #4c1d9512; transition:transform var(--hover-time),box-shadow var(--hover-time); }
-.card:hover { transform:translateY(var(--hover-lift)); box-shadow:0 12px 24px #4c1d9526; }
-.card .emoji { font-size:2rem; }
-.card h3 { margin:10px 0 8px; }
-.timeline { max-width:680px; margin:26px auto 0; border-left:3px solid var(--accent-color); padding-left:24px; }
-.item { position:relative; padding:0 0 22px; }
-.item:before { content:""; position:absolute; left:-33px; top:7px; width:14px; height:14px; border-radius:50%; background:var(--accent-color); }
-.item strong { color:var(--main-color); display:inline-block; min-width:90px; }
-details { background:white; margin:12px auto; padding:17px 20px; border-radius:var(--corner); max-width:760px; box-shadow:0 3px 12px #4c1d9510; }
-summary { cursor:pointer; color:var(--main-color); font-weight:bold; font-family:var(--heading-font); }
-.contact-box { text-align:center; background:white; border-radius:var(--corner); padding:28px; }
-footer { background:var(--main-color); color:white; text-align:center; padding:22px; }
-footer p { margin:4px; }
-@media(max-width:680px) { .nav { align-items:flex-start; flex-direction:column; gap:8px; } nav { gap:10px 14px; } .hero { padding:65px 16px; } section { padding:52px 18px; } }
-@media(prefers-reduced-motion:reduce) { html {scroll-behavior:auto} *,*::before,*::after { transition-duration:.01ms !important; } }
+body { font-family: var(--body-font); background: var(--background-color); color: var(--text-color); line-height: 1.6; }
+h1, h2, h3 { font-family: var(--heading-font); color: var(--main-color); line-height: 1.2; }
+h2 { font-size: 1.8rem; margin-bottom: 16px; }
+
+header { position: sticky; top: 0; z-index: 1; background: var(--main-color); color: white;
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 5%; }
+.logo { font-family: var(--heading-font); font-size: 1.3rem; font-weight: bold; }
+nav { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+nav a { color: white; text-decoration: none; font-size: 0.9rem; }
+nav a:hover { text-decoration: underline; }
+
+section { max-width: 900px; margin: 0 auto; padding: 48px 5%; scroll-margin-top: 80px; }
+
+.hero { text-align: center; padding-top: 64px; }
+.hero .phone { font-size: 4rem; }
+.hero h1 { font-size: clamp(2rem, 7vw, 3.2rem); margin: 8px 0 20px; }
+#status { font-weight: bold; margin-bottom: 20px; }
+.button { display: inline-block; background: var(--accent-color); color: white; text-decoration: none;
+  padding: 14px 28px; border-radius: var(--corner); font-weight: bold; transition: transform var(--hover-time); }
+.button:hover { transform: translateY(-3px); }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px; }
+.card, details { background: white; border-radius: var(--corner); }
+.card { padding: 24px; text-align: center; border-top: 5px solid var(--main-color); transition: transform var(--hover-time); }
+.card:hover { transform: translateY(var(--hover-lift)); }
+.card div { font-size: 2.5rem; }
+.card h3 { font-size: 1.1rem; margin: 8px 0; }
+.price { font-size: 1.3rem; font-weight: bold; }
+
+details { padding: 16px; margin-bottom: 12px; }
+summary { cursor: pointer; font-weight: bold; color: var(--main-color); }
+details p { margin-top: 8px; }
+
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent-color); outline-offset: 2px; }
+footer { background: var(--main-color); color: white; text-align: center; padding: 24px 5%; }
+
+/* Fade-in: added by JavaScript, so the page still shows without it */
+.fade { opacity: 0; transform: translateY(var(--fade-distance)); transition: opacity var(--fade-time), transform var(--fade-time); }
+.fade.visible { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .fade { opacity: 1; transform: none; transition: none; }
+}
 </style>
 </head>
 <body>
+
 <!-- HEADER SECTION -->
-<header><div class="nav"><a class="brand" href="#home">⚡ TechSpark 2027</a><nav aria-label="Main menu"><a href="#about">About</a><a href="#events">Events</a><a href="#schedule">Schedule</a><a href="#faqs">FAQs</a><a href="#contact">Contact</a></nav></div></header>
+<header>
+  <div class="logo">🔧 QuickFix Mobiles</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#hours">Hours</a>
+    <a href="#faq">FAQs</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
 <!-- HERO SECTION -->
-<div class="hero" id="home"><span class="pill">📅 20 February 2027 · 9 AM · College Main Auditorium</span><h1>One day. Five events.<br>Endless ideas.</h1><p>Bring your curiosity. Find your next big idea at TechSpark.</p><a class="button" href="#events">View Events</a><div class="countdown" id="countdown" aria-live="polite"></div></div>
+<section class="hero">
+  <div class="phone">📱</div>
+  <h1>Your phone, fixed the same day</h1>
+  <p id="status"></p>
+  <a class="button" href="#services">See Our Services</a>
+</section>
+
 <!-- ABOUT SECTION -->
-<section id="about"><h2 class="section-title">A day to explore, create, and play</h2><p class="intro">TechSpark 2027 brings students together for a full day of challenges, creativity, projects, and friendly competition. Pick an event, share your ideas, and be part of the spark.</p></section>
-<!-- EVENTS SECTION -->
-<section id="events"><h2 class="section-title">Find your event</h2><p class="intro">Five ways to take part. Which one is calling you?</p><div class="cards"><article class="card"><span class="emoji">💻</span><h3>Coding Contest</h3><p>Put your coding skills to the test.</p></article><article class="card"><span class="emoji">🧠</span><h3>Quiz</h3><p>Think fast and show what you know.</p></article><article class="card"><span class="emoji">🎨</span><h3>Poster Design</h3><p>Turn your ideas into a visual story.</p></article><article class="card"><span class="emoji">🚀</span><h3>Project Expo</h3><p>Share a project and inspire others.</p></article><article class="card"><span class="emoji">🎮</span><h3>Gaming</h3><p>Bring your game face and join in.</p></article></div></section>
-<!-- SCHEDULE SECTION -->
-<section id="schedule"><h2 class="section-title">The day at a glance</h2><div class="timeline"><div class="item"><strong>9 AM</strong> Inauguration</div><div class="item"><strong>10 AM</strong> Events begin</div><div class="item"><strong>1 PM</strong> Lunch</div><div class="item"><strong>2 PM</strong> Finals</div><div class="item"><strong>4 PM</strong> Prize distribution</div></div></section>
+<section id="about">
+  <h2>About us</h2>
+  <p>QuickFix Mobiles is a mobile repair shop for students and families nearby. We help with screens, batteries, charging ports and software updates.</p>
+</section>
+
+<!-- SERVICES SECTION -->
+<section id="services">
+  <h2>Our services</h2>
+  <div class="cards">
+    <div class="card"><div>📱</div><h3>Screen replacement</h3><p class="price">Rs. 1500</p></div>
+    <div class="card"><div>🔋</div><h3>Battery change</h3><p class="price">Rs. 800</p></div>
+    <div class="card"><div>🔌</div><h3>Charging port repair</h3><p class="price">Rs. 500</p></div>
+    <div class="card"><div>⚙️</div><h3>Software update</h3><p class="price">Rs. 300</p></div>
+  </div>
+</section>
+
+<!-- OPENING HOURS SECTION -->
+<section id="hours">
+  <h2>Opening hours</h2>
+  <p>🕙 Open every day, <span class="time-range">10 AM to 8 PM</span></p>
+</section>
+
 <!-- FAQ SECTION -->
-<section id="faqs"><h2 class="section-title">FAQs</h2><details><summary>When and where is TechSpark 2027?</summary><p>20 February 2027, starting at 9 AM, at the College Main Auditorium.</p></details><details><summary>What events can I join?</summary><p>Coding Contest, Quiz, Poster Design, Project Expo, and Gaming.</p></details><details><summary>How do I find more participation details?</summary><p>Add details here</p></details></section>
+<section id="faq">
+  <h2>FAQs</h2>
+  <details>
+    <summary>When is the shop open?</summary>
+    <p>Every day, <span class="time-range">10 AM to 8 PM</span>.</p>
+  </details>
+  <details>
+    <summary>How much is a screen replacement?</summary>
+    <p>Screen replacement costs Rs. 1500.</p>
+  </details>
+  <details>
+    <summary>Is there a warranty on repairs?</summary>
+    <p>Add details here</p>
+  </details>
+</section>
+
 <!-- CONTACT SECTION -->
-<section id="contact"><h2 class="section-title">Got a question?</h2><div class="contact-box"><p>We’d love to hear from you. Contact details: <strong>Add details here</strong></p></div></section>
+<section id="contact">
+  <h2>Visit us</h2>
+  <p>📍 Address: Add details here</p>
+  <p>📞 Phone: Add details here</p>
+  <p>✉️ Email: Add details here</p>
+</section>
+</main>
+
 <!-- FOOTER SECTION -->
-<footer><p>⚡ TechSpark 2027</p><p>One day. Five events. Endless ideas.</p></footer>
+<footer>
+  <p>QuickFix Mobiles (an imaginary shop)</p>
+</footer>
+
 <script>
 // EDIT ZONE 3: SETTINGS
 const FADE_START = 0.2;
-const EVENT_DATE = "2027-02-20T09:00:00";
+const OPEN_HOUR = 10;
+const CLOSE_HOUR = 20;
 
-const countdown = document.getElementById('countdown');
-const eventTime = new Date(EVENT_DATE).getTime();
-function updateCountdown() {
-  const remaining = eventTime - Date.now();
-  if (remaining <= 0) { countdown.textContent = 'The event has started!'; return; }
-  const days = Math.floor(remaining / 86400000);
-  const hours = Math.floor((remaining % 86400000) / 3600000);
-  const minutes = Math.floor((remaining % 3600000) / 60000);
-  const seconds = Math.floor((remaining % 60000) / 1000);
-  countdown.innerHTML = `<div class="count"><strong>${days}</strong>days</div><div class="count"><strong>${hours}</strong>hours</div><div class="count"><strong>${minutes}</strong>minutes</div><div class="count"><strong>${seconds}</strong>seconds</div>`;
+// Turns 20 into "8 PM"
+function formatHour(hour) {
+  const suffix = hour % 24 < 12 ? "AM" : "PM";
+  return (hour % 12 || 12) + " " + suffix;
 }
-updateCountdown();
-setInterval(updateCountdown, 1000);
-const observer = new IntersectionObserver(entries => entries.forEach(entry => {
-  if (entry.isIntersecting && entry.intersectionRatio >= FADE_START) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
-}), { threshold: [FADE_START] });
-document.querySelectorAll('section').forEach(section => observer.observe(section));
+
+// Keep the written hours matching the settings
+document.querySelectorAll(".time-range").forEach(function (item) {
+  item.textContent = formatHour(OPEN_HOUR) + " to " + formatHour(CLOSE_HOUR);
+});
+
+// Show "Open now" or "Closed" using the visitor's device time
+function updateStatus() {
+  const hour = new Date().getHours();
+  const isOpen = hour >= OPEN_HOUR && hour < CLOSE_HOUR;
+  document.getElementById("status").textContent = isOpen ? "🟢 Open now" : "🔴 Closed";
+}
+updateStatus();
+setInterval(updateStatus, 60000); // check again every minute
+
+// Fade sections in as they scroll into view
+if ("IntersectionObserver" in window) {
+  const observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: FADE_START });
+
+  document.querySelectorAll("section").forEach(function (section) {
+    section.classList.add("fade");
+    observer.observe(section);
+  });
+}
 </script>
 </body>
 </html>
